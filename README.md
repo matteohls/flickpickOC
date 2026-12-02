@@ -1,4 +1,6 @@
-# flickpickOC
+# Flick Pick onderzoekscompetentie
+<img width="216" height="144" alt="Movie We got you!" src="https://github.com/user-attachments/assets/c6dc965e-45bc-4a79-9016-95ec89c1f081" />
+
 
 | Datum      | Van   | Tot   | Tijd    | Omschrijving |
 |------------|-------|-------|---------|--------------|
