@@ -16,3 +16,4 @@
 | 22/11/2026 | 10:20 | 14:30 | 250 min | Eindigen schets |
 | 23/11/2026 | 18:30 | 18:50 | 20 min  | Logboek maken + puntjes op de i schets |
 | 25/11/2026 | 9:00  | 9:05  | 5 min   | Een likebutton maken en een like menutje |
+|2/12/2026   | 14:30 | 14:45 | 15 min  | De enquete anoniem maken|
